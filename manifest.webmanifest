@@ -1,0 +1,30 @@
+{
+  "name": "QWarung Kasir Digital",
+  "short_name": "QWarung",
+  "lang": "id",
+  "start_url": "./",
+  "id": "./",
+  "description": "Kasir digital untuk warung: transaksi, stok, kasbon, laporan, dan struk.",
+  "categories": [
+    "business",
+    "finance"
+  ],
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F8F8",
+  "theme_color": "#4DB6AC",
+  "icons": [
+    {
+      "src": "ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
